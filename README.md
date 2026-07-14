@@ -1,10 +1,11 @@
 # SentinelAI: Fraud Pattern Analysis & Risk Scoring Pipeline
-
 An end-to-end data analytics project on the PaySim synthetic mobile money dataset, built to identify fraud patterns, quantify them with SQL, and evaluate whether they hold up as genuine signals versus artifacts of how the data was simulated.
 
-**Dataset:** PaySim1 (Synthetic Financial Datasets For Fraud Detection), ~6.36M transactions, 30 simulated days.
-**Stack:** Databricks (Free Edition, serverless), PySpark, Delta Lake, SQL, MLlib (Random Forest).
+Dataset: PaySim1 (Synthetic Financial Datasets For Fraud Detection), ~6.36M transactions, 30 simulated days. Stack: Databricks (Free Edition, serverless), PySpark, Delta Lake, SQL, MLlib (Random Forest).
 
+
+
+Power BI dashboard built on the fraud pattern analysis output. To interact with the live report (filters, drill-throughs), download SentinelAI_Fraud_Dashboard.pbix and open it in Power BI Desktop.
 ---
 
 ## 1. Pipeline Architecture
